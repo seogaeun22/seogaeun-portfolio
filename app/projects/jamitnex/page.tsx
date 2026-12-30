@@ -4,7 +4,7 @@ import ProjectVideoPreview from '@/components/ProjectVideoPreview';
 import designPrompt from '@/data/jamitnex-design-prompt.json';
 import { Github, Play, Download } from 'lucide-react';
 
-const repository = 'https://github.com/Bazzi4263/MyFirst3D';
+const repository = 'https://github.com/seogaeun22/MyFirst3D';
 const revision = 'e4475b8';
 const source = (path: string) => `${repository}/blob/${revision}/Assets/${path}`;
 const runtime = 'WordSentenceClickPrototype/Runtime/';

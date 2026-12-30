@@ -242,7 +242,7 @@ export const projectsData = [
     teamSize: "4인 프로젝트",
     role: "OpenAI Codex를 활용한 AI 기반 게임 개발, 메인 기획 및 시나리오 작성, 게임 화면·미니게임·UI 디자인, 미니 게임 개발, 실사 영상 연기, Suno AI를 활용한 BGM 제작, QA(게임 플레이 테스트 및 버그 발견·수정) 담당",
     roleItems: ["기획: 메인 기획·시나리오 작성","디자인·개발: 미니게임·UI 제작 및 Codex 활용","QA: 플레이 테스트·버그 발견과 수정","콘텐츠: 실사 영상 연기·Suno AI BGM 제작"],
-    github: "https://github.com/Bazzi4263/MyFirst3D",
+    github: "https://github.com/seogaeun22/MyFirst3D",
     playLink: "https://youtu.be/H6Mu9AAfaFk",
     image: "/projects/jamitnex/thumbnail.png",
     details: {
@@ -254,7 +254,7 @@ export const projectsData = [
       ],
       techStack: ["Unity", "OpenAI Codex", "Suno AI"],
       githubLinks: [
-        "https://github.com/Bazzi4263/MyFirst3D"
+        "https://github.com/seogaeun22/MyFirst3D"
       ],
       playLinks: [
         { name: "플레이 영상", url: "https://youtu.be/H6Mu9AAfaFk" }

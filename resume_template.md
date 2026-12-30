@@ -74,7 +74,7 @@
   - QA: 게임 플레이 테스트 및 버그 발견·수정
   - 콘텐츠: 실사 영상 연기·Suno AI BGM 제작
 - **영상**: [플레이 영상](https://youtu.be/H6Mu9AAfaFk)
-- **GitHub**: [소스 코드](https://github.com/Bazzi4263/MyFirst3D)
+- **GitHub**: [소스 코드](https://github.com/seogaeun22/MyFirst3D)
 
 ### 4. Diet Defense
 
